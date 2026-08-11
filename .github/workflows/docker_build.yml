@@ -27,8 +27,7 @@ jobs:
           context: ./
           push: true
           # dockerfile: ./Dockerfile
-          tags: rodsilca/webacademy:latest
-
+          tags: rodsss/webacademy:latest
   deploy:
     runs-on: ubuntu-latest
     steps:
